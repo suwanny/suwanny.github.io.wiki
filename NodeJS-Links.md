@@ -3,6 +3,9 @@
 
 ## Web Frameworks
 
+## HTTP Requests
+* [superagent](http://visionmedia.github.io/superagent/)
+
 ## Database Interfaces
 
 ## Flow Control
