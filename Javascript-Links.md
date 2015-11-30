@@ -3,7 +3,7 @@
 
 # Books
 * [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read/)
-
+* [Managing Programmers by Douglas Crockford](https://www.youtube.com/watch?v=NPlMcUxFOlY)
 
 # Videos
 * [Douglas Crockford: The Better Parts - JSConfUY 2014](https://www.youtube.com/watch?v=bo36MrBfTk4)
