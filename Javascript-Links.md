@@ -10,3 +10,5 @@
 # Videos
 * [Douglas Crockford: The Better Parts - JSConfUY 2014](https://www.youtube.com/watch?v=bo36MrBfTk4)
 
+# Design Patterns
+* https://en.wikipedia.org/wiki/Dependency_injection
